@@ -26,16 +26,16 @@ Most of what you'll find is Python: a small game I wrote as a course project, an
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/abdalrahman-alwakel/text-adventure-game"><img src="text-adventure-game.svg" alt="Terminal screenshot of the Enchanted Forest game running" width="100%"></a>
       <h3>Enchanted Forest</h3>
       <p>A console adventure game in Python: three locations, random events, and weapon-based combat where the wrong choice costs you points.</p>
       <p><sub>Python · <a href="https://github.com/abdalrahman-alwakel/text-adventure-game">Code</a></sub></p>
+      <a href="https://github.com/abdalrahman-alwakel/text-adventure-game"><img src="text-adventure-game.svg" alt="Terminal screenshot of the Enchanted Forest game running" width="100%"></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://abdalrahman-alwakel.github.io/eid-al-adha-guide/"><img src="eid-al-adha-guide.svg" alt="The Eid al-Adha guide site, Arabic right-to-left single page" width="100%"></a>
       <h3>Eid al-Adha Guide</h3>
       <p>A single-page Arabic site on the first ten days of Dhul Hijjah, the sacrifice and Hajj: right-to-left layout, dhikr counters, and a countdown to Arafah day.</p>
       <p><sub>HTML · CSS · JavaScript · <a href="https://abdalrahman-alwakel.github.io/eid-al-adha-guide/">Live site</a></sub></p>
+      <a href="https://abdalrahman-alwakel.github.io/eid-al-adha-guide/"><img src="eid-al-adha-guide.svg" alt="The Eid al-Adha guide site, an Arabic right-to-left single page" width="100%"></a>
     </td>
   </tr>
 </table>
