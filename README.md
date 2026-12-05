@@ -1,6 +1,6 @@
 # Hi, I'm Abdelrahman 👋
 
-**Aspiring AI Engineer** · Python & C++ · Generative AI
+**Aspiring AI Engineer** · Python & C++ · Generative AI  
 Business Administration and Finance student (English Section) @ **Alexandria University** 🇪🇬
 
 I'm a business student building toward AI engineering. I write Python, work with LLMs and the Gemini API, and I'm learning machine learning step by step, with projects on GitHub as I go.
