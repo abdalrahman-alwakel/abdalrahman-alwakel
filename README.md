@@ -12,18 +12,20 @@
 
 I study Business Administration and Finance at Alexandria University, and outside class I'm teaching myself AI engineering by building things and putting them here.
 
-Most of what you'll find is Python: a small game I wrote as a course project, and an end-to-end machine learning project I'm working on now. I'd rather show a project with its rough edges than a list of buzzwords.
+Most of what you'll find is Python: a small game I wrote as a course project, and a customer-churn model I built end to end, from cleaning the data to comparing nine classifiers on one held-out split. I'd rather show a project with its rough edges than a list of buzzwords.
 
 **I'm looking for an AI / ML or software internship in Alexandria** (on-site or hybrid).
-
-## What I'm working on
-
-**Telco Customer Churn** — my first full ML project. Cleaning the data, training a few classifiers, and comparing them on the same split instead of reporting one lucky number. In progress, started December 2026.
-[Repository →](https://github.com/abdalrahman-alwakel/telco-churn-prediction)
 
 ## Projects
 
 <table>
+  <tr>
+    <td width="100%" valign="top">
+      <h3>Telco Customer Churn</h3>
+      <p>Churn prediction on 7,043 telecom accounts. Nine classifiers compared on one held-out test set; a soft-voting ensemble flags 71% of the customers who actually churn at 0.84 ROC AUC. The notebook, the dataset and every figure are in the repo, so the numbers can be re-run.</p>
+      <p><sub>Python · pandas · scikit-learn · Jupyter · <a href="https://github.com/abdalrahman-alwakel/telco-churn-prediction">Code</a></sub></p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>Enchanted Forest</h3>
