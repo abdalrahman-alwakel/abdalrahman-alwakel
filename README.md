@@ -6,6 +6,7 @@
   <a href="https://www.linkedin.com/in/abdelrahman-alwakel"><img src="https://img.shields.io/badge/LinkedIn-Abdelrahman%20Fathallah-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/Alexandria-Egypt-2d6a4f?style=flat-square&logo=googlemaps&logoColor=white" alt="Alexandria, Egypt">
   <img src="https://img.shields.io/badge/Open%20to-AI%20engineering%20%26%20ML%20internships-1f6feb?style=flat-square" alt="Open to AI engineering and machine learning internships">
+  <a href="https://drive.google.com/file/d/1VmK_EK3d-FmrAtKteGnBjpzTJe_FB-iJ/view"><img src="https://img.shields.io/badge/CV-Download%20PDF-d4af37?style=flat-square&logo=googledrive&logoColor=white" alt="Download CV (PDF)"></a>
 </p>
 
 ## Hi, I'm Abdelrahman
@@ -76,6 +77,7 @@ Churn prediction on 7,043 telecom accounts, built end to end: cleaning, one stra
 
 | Certificate | Issuer | Year |
 |---|---|---|
+| [AI Foundations](https://oaiacademy.credential.net/4d04acbc-f40f-4e8a-87eb-eed8419fc1e1) | OpenAI Academy | 2026 |
 | AWS AI (Manara) | Manara | 2026 |
 | [Introduction to Modern AI](https://www.credly.com/badges/343e8bec-472b-4cef-9e57-64ed81495bbc) | Cisco Networking Academy | 2026 |
 | [Intro to AI and Gen AI, Nomu Al Ghurair TechUp Explorer](https://www.udacity.com/certificate/e/af9c611a-c7e1-11f1-8f91-8fc3aa2cd9b8) | Udacity | 2026 |
