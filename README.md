@@ -78,7 +78,7 @@ Churn prediction on 7,043 telecom accounts, built end to end: cleaning, one stra
 | Certificate | Issuer | Year |
 |---|---|---|
 | [AI Foundations](https://oaiacademy.credential.net/4d04acbc-f40f-4e8a-87eb-eed8419fc1e1) | OpenAI Academy | 2026 |
-| AWS AI (Manara) | Manara | 2026 |
+| [AWS AI (Manara)](https://files.instinct.com/75acet8f87gw-manara-aws-ai-practitioner-certificate) | Manara | 2026 |
 | [Introduction to Modern AI](https://www.credly.com/badges/343e8bec-472b-4cef-9e57-64ed81495bbc) | Cisco Networking Academy | 2026 |
 | [Intro to AI and Gen AI, Nomu Al Ghurair TechUp Explorer](https://www.udacity.com/certificate/e/af9c611a-c7e1-11f1-8f91-8fc3aa2cd9b8) | Udacity | 2026 |
 | [DECI Level Two Nanodegree](https://confirm.udacity.com/53X5LHGM) | Udacity × MCIT | 2024 |
