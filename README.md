@@ -78,7 +78,7 @@ Churn prediction on 7,043 telecom accounts, built end to end: cleaning, one stra
 |---|---|---|
 | AWS AI (Manara) | Manara | 2026 |
 | [Introduction to Modern AI](https://www.credly.com/badges/343e8bec-472b-4cef-9e57-64ed81495bbc) | Cisco Networking Academy | 2026 |
-| Intro to AI and Gen AI, Nomu Al Ghurair TechUp Explorer | Udacity | 2026 |
+| [Intro to AI and Gen AI, Nomu Al Ghurair TechUp Explorer](https://www.udacity.com/certificate/e/af9c611a-c7e1-11f1-8f91-8fc3aa2cd9b8) | Udacity | 2026 |
 | [DECI Level Two Nanodegree](https://confirm.udacity.com/53X5LHGM) | Udacity × MCIT | 2024 |
 | [Gemini API](https://www.udacity.com/certificate/e/91a7263a-3e0a-11ef-a47a-cbfb0a6fa37d) | Udacity | 2024 |
 | [1 Million Prompters](https://omp.dub.ai/certificate/lK3C9UQ3Uk2J) | Dubai Future Foundation | — |
