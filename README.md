@@ -14,11 +14,12 @@ I'm a Business Administration student at Alexandria University, teaching myself 
 
 Most of what you'll find is Python: a customer-churn model I built end to end, from cleaning the data to comparing nine classifiers on one held-out split, and a small game I wrote as a course project. I'd rather show a project with its rough edges than a list of buzzwords.
 
+**I'm looking for an AI engineering or machine learning internship in Alexandria** (on-site or hybrid).
+
 <table>
   <tr><td><b>Focus</b></td><td>AI engineering and machine learning</td></tr>
   <tr><td><b>Studying</b></td><td>Business Administration, Alexandria University (GPA 3.9 / 4.0)</td></tr>
   <tr><td><b>Based in</b></td><td>Alexandria, Egypt</td></tr>
-  <tr><td><b>Open to</b></td><td>AI engineering and machine learning internships, on-site or hybrid</td></tr>
 </table>
 
 ## Selected work
